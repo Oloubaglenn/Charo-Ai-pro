@@ -1,0 +1,8 @@
+cd path/to/charo-prototype-updated
+git init
+git remote add origin https://github.com/Oloubaglenn/Charo-Ai-pro.git
+git branch -M main
+git add .
+git commit -m "Initial commit – prototype Charo-like"
+git push -u origin main
+ 
